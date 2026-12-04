@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470" role="img" aria-labelledby="t">
+<title id="t">Upstream Ledger for sasmith-14: 7 merged pull requests in 5 repositories, 3 in review</title>
+<style>text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;fill:#1f2328} .m{fill:#59636e} .a{fill:#1a7f37} .b{font-weight:700}</style>
+<rect x="0.5" y="0.5" width="819" height="469" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="33" cy="34" r="5" fill="#1a7f37"/>
+<text x="46" y="39" font-size="15" class="b a" letter-spacing="2">UPSTREAM LEDGER</text>
+<text x="792" y="39" font-size="12" class="m" text-anchor="end">merged work in other people's repositories</text>
+<line x1="28" y1="58" x2="792" y2="58" stroke="#d0d7de"/>
+<text x="28" y="104" font-size="30" class="b a">7</text>
+<text x="28" y="126" font-size="11" class="m" letter-spacing="1">MERGED</text>
+<text x="181" y="104" font-size="30" class="b">5</text>
+<text x="181" y="126" font-size="11" class="m" letter-spacing="1">REPOS</text>
+<text x="334" y="104" font-size="30" class="b">1,966</text>
+<text x="334" y="126" font-size="11" class="m" letter-spacing="1">STAR REACH</text>
+<text x="486" y="104" font-size="30" class="b">3</text>
+<text x="486" y="126" font-size="11" class="m" letter-spacing="1">IN REVIEW</text>
+<text x="639" y="104" font-size="30" class="b">4</text>
+<text x="639" y="126" font-size="11" class="m" letter-spacing="1">ISSUES FIXED</text>
+<line x1="28" y1="146" x2="792" y2="146" stroke="#d0d7de"/>
+<text x="28" y="176" font-size="14">JuliaGPU/GPUArrays.jl</text>
+<text x="446" y="176" font-size="13" class="m" text-anchor="end">★ 462</text>
+<rect x="470" y="164" width="14" height="14" rx="2" fill="#1a7f37"/>
+<rect x="489" y="164" width="14" height="14" rx="2" fill="#1a7f37"/>
+<text x="792" y="176" font-size="12" class="m" text-anchor="end">2 merged</text>
+<text x="28" y="204" font-size="14">apache/wayang</text>
+<text x="446" y="204" font-size="13" class="m" text-anchor="end">★ 286</text>
+<rect x="470" y="192" width="14" height="14" rx="2" fill="#1a7f37"/>
+<rect x="489" y="192" width="14" height="14" rx="2" fill="#1a7f37"/>
+<rect x="508.75" y="192.75" width="12.5" height="12.5" rx="2" fill="none" stroke="#2da44e" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="792" y="204" font-size="12" class="m" text-anchor="end">2 merged · 1 in review</text>
+<text x="28" y="232" font-size="14">JuliaGPU/KernelAbstractions.jl</text>
+<text x="446" y="232" font-size="13" class="m" text-anchor="end">★ 537</text>
+<rect x="470" y="220" width="14" height="14" rx="2" fill="#1a7f37"/>
+<rect x="489.75" y="220.75" width="12.5" height="12.5" rx="2" fill="none" stroke="#2da44e" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="792" y="232" font-size="12" class="m" text-anchor="end">1 merged · 1 in review</text>
+<text x="28" y="260" font-size="14">JuliaGPU/Metal.jl</text>
+<text x="446" y="260" font-size="13" class="m" text-anchor="end">★ 475</text>
+<rect x="470" y="248" width="14" height="14" rx="2" fill="#1a7f37"/>
+<text x="792" y="260" font-size="12" class="m" text-anchor="end">1 merged</text>
+<text x="28" y="288" font-size="14">JuliaGPU/AcceleratedKernels.jl</text>
+<text x="446" y="288" font-size="13" class="m" text-anchor="end">★ 206</text>
+<rect x="470" y="276" width="14" height="14" rx="2" fill="#1a7f37"/>
+<text x="792" y="288" font-size="12" class="m" text-anchor="end">1 merged</text>
+<text x="28" y="316" font-size="14">SciML/DiffEqGPU.jl</text>
+<text x="446" y="316" font-size="13" class="m" text-anchor="end">★ 332</text>
+<rect x="470.75" y="304.75" width="12.5" height="12.5" rx="2" fill="none" stroke="#2da44e" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="792" y="316" font-size="12" class="m" text-anchor="end">1 in review</text>
+<text x="792" y="342" font-size="11" class="m" text-anchor="end">■ merged   ▢ in review   ★ reach = combined stars of repos with a merged PR</text>
+<line x1="28" y1="360" x2="792" y2="360" stroke="#d0d7de"/>
+<line x1="36" y1="392" x2="784" y2="392" stroke="#eaeef2" stroke-width="3"/>
+<line x1="36" y1="392" x2="285" y2="392" stroke="#1a7f37" stroke-width="3"/>
+<circle cx="36" cy="392" r="5" fill="#1a7f37" stroke="#1a7f37" stroke-width="2"/>
+<text x="36" y="418" font-size="12" class="" text-anchor="start">Explorer</text>
+<circle cx="285" cy="392" r="7" fill="#1a7f37" stroke="#1a7f37" stroke-width="2"/>
+<text x="285" y="418" font-size="12" class="b a" text-anchor="middle">Contributor</text>
+<circle cx="535" cy="392" r="5" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<text x="535" y="418" font-size="12" class="m" text-anchor="middle">Regular</text>
+<circle cx="784" cy="392" r="5" fill="#ffffff" stroke="#d0d7de" stroke-width="2"/>
+<text x="784" y="418" font-size="12" class="m" text-anchor="end">Core-track</text>
+<text x="28" y="452" font-size="11" class="m">next: Regular (15+ merged, or 5+ in one repo)</text>
+<text x="792" y="452" font-size="11" class="m" text-anchor="end">updated 2026-12-04</text>
+</svg>
