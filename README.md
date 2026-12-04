@@ -24,8 +24,8 @@ I build storage and search systems, and I contribute upstream to Julia's GPU sta
 |  | [Fix JavaReservoirSampleOperator returning the whole input when the dataset size is unknown](https://github.com/apache/wayang/pull/885) | in review 2026-11-14 |
 | [JuliaGPU/KernelAbstractions.jl](https://github.com/JuliaGPU/KernelAbstractions.jl) ★537 | [Add `get_backend` for `Memory`](https://github.com/JuliaGPU/KernelAbstractions.jl/pull/948) | merged 2026-11-07 |
 |  | [Accept `Memory` as a kernel argument on the POCL backend](https://github.com/JuliaGPU/KernelAbstractions.jl/pull/957) | in review 2026-11-07 |
-| [JuliaGPU/Metal.jl](https://github.com/JuliaGPU/Metal.jl) ★475 | [Accept flushed subnormals in the BFloat16 conversion test](https://github.com/JuliaGPU/Metal.jl/pull/1136) | merged 2026-11-25 |
-| [JuliaGPU/AcceleratedKernels.jl](https://github.com/JuliaGPU/AcceleratedKernels.jl) ★206 | [Run operations on BitArrays on the host, writing to them on one task](https://github.com/JuliaGPU/AcceleratedKernels.jl/pull/210) | merged 2026-11-25 |
+| [JuliaGPU/Metal.jl](https://github.com/JuliaGPU/Metal.jl) ★475 | [Accept flushed subnormals in the BFloat16 conversion test](https://github.com/JuliaGPU/Metal.jl/pull/1136) | merged 2026-01-01 |
+| [JuliaGPU/AcceleratedKernels.jl](https://github.com/JuliaGPU/AcceleratedKernels.jl) ★206 | [Run operations on BitArrays on the host, writing to them on one task](https://github.com/JuliaGPU/AcceleratedKernels.jl/pull/210) | merged 2026-01-01 |
 | [SciML/DiffEqGPU.jl](https://github.com/SciML/DiffEqGPU.jl) ★332 | [Support `DynamicalODEFunction` and `SecondOrderODEProblem` in `EnsembleGPUArray`](https://github.com/SciML/DiffEqGPU.jl/pull/592) | in review 2026-11-07 |
 
 </details>
