@@ -39,8 +39,6 @@ I build storage and search systems, and I contribute upstream to Julia's GPU sta
   Hybrid search over GitHub repositories: BM25 and MiniLM embeddings fused with Reciprocal Rank Fusion. Run on a 4,000-repo corpus, with a relevance-evaluation fixture and latency benchmarks.
 - **[pilot](https://github.com/sasmith-14/pilot)** · Python\
   Local AI agent runtime: tool calling, per-tool allow/ask/deny permissions, redacted JSONL run traces. Talks to Gemini and Ollama over raw HTTP, with no LLM SDKs.
-- **[krypt](https://github.com/sasmith-14/krypt)** · Node.js\
-  Real-time messaging backend: Socket.io delivery, JWT auth, bcrypt, rate limiting, NoSQL-injection and XSS defenses, documented threat model.
 
 ## Stack
 
